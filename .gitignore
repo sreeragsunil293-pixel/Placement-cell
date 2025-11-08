@@ -1,0 +1,30 @@
+# Flutter/Dart/Pub ignored files
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Android outputs
+android/app/debug
+android/app/profile
+android/app/release
+
+# Generated plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+*.iml
+
+# Exceptions
+!assets/
+
+
